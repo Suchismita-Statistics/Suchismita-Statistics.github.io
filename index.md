@@ -46,6 +46,10 @@ I grew up in Kolkata, India, completed my undergraduate degree at St. Xavier’s
    - **STA 332: Statistical Inference (Head TA)**, Spring 2026
       <br>
      Instructor: [Sifan Liu](https://liusf15.github.io/index.html)
+   - **STA 402L: Bayesian Statistical Modeling and Data Analysis (Head TA)**, Fall 2026
+      <br>
+     Instructor: [David Dunson](https://www.daviddunson.com)
+
 
 ## Conferences and Workshops
 - Computational and Methodological Statistics 2025, Dec 13-15, 2025
