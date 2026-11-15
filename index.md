@@ -52,6 +52,8 @@ I grew up in Kolkata, India, completed my undergraduate degree at St. Xavier’s
 
 
 ## Conferences and Workshops
+- Joint Statistical Meetings 2026, Aug 1–6, 2026
+- Eastern North American Region (ENAR) 2026, Mar 15–18, 2026
 - Computational and Methodological Statistics 2025, Dec 13-15, 2025
 - BIRS-CMO workshop - Mathematical and Statistical Challenges in Post-Pandemic Epidemiology and Public Health, Jun 15-20, 2025
 - International Indian Statistical Association 2025, Dec 27-31, 2024
