@@ -27,6 +27,11 @@ I grew up in Kolkata, India, completed my undergraduate degree at St. Xavier’s
    <br>
    [St. Xavier's College](https://www.sxccal.edu) (Autonomous college under Calcutta University), India
 
+  ## Selected Honors and Awards
+
+- **2027** — ENAR Distinguished Student Paper Award
+- **2026** — Student Paper Competition Travel Award, International Indian Statistical Association (IISA)
+  
 ## Teaching Assistant Experience
    - **STA 210: Regresssion Analysis**, Spring 2023
       <br>
