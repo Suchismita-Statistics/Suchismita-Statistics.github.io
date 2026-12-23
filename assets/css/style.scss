@@ -18,25 +18,25 @@ html {
 
 #section-nav {
   position: fixed;
-  top: 8em;
-  right: 1.5em;
-  width: 7.5em;
+  top: 3em;
+  right: 2.5em;
   z-index: 100;
+
+  display: flex;
+  gap: 1.4em;
+  align-items: center;
+
   font-size: 0.85em;
-  line-height: 1.5;
-  text-align: left;
+  white-space: nowrap;
 }
 
 #section-nav a {
-  display: block;
-  width: fit-content;
-  margin-bottom: 0.35em;
+  display: inline-block;
   padding: 0;
 
-  color: #49bf9d;
-  border-bottom: dotted 1px;
+  color: #49bf9d !important;
+  border-bottom: dotted 1px #49bf9d;
   text-decoration: none;
-  font-size: 1em;
 }
 
 #section-nav a:hover,
