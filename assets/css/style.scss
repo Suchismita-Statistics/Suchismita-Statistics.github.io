@@ -2,3 +2,55 @@
 ---
 
 @import "strata-academic";
+/* Right-side section navigation */
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media screen and (min-width: 1281px) {
+  #main {
+    width: calc(72% - 9em);
+    max-width: 54em;
+  }
+}
+
+#section-nav {
+  position: fixed;
+  top: 8em;
+  right: 1.5em;
+  width: 7.5em;
+  z-index: 100;
+  font-size: 0.85em;
+  line-height: 1.5;
+  text-align: left;
+}
+
+#section-nav .section-nav-title {
+  margin-bottom: 0.65em;
+  color: #999999;
+  font-size: 0.72em;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+#section-nav a {
+  display: block;
+  padding: 0.22em 0;
+  color: #666666;
+  border-bottom: 0;
+  text-decoration: none;
+}
+
+#section-nav a:hover,
+#section-nav a:focus {
+  color: #000000 !important;
+  border-bottom: 0;
+}
+
+@media screen and (max-width: 1280px) {
+  #section-nav {
+    display: none;
+  }
+}
