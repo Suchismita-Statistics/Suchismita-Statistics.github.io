@@ -1,6 +1,15 @@
 ---
 layout: homepage
 ---
+<div class="section-nav">
+  <a href="#welcome">About</a> &nbsp;·&nbsp;
+  <a href="#publications">Publications</a> &nbsp;·&nbsp;
+  <a href="#education">Education</a> &nbsp;·&nbsp;
+  <a href="#selected-honors-and-awards">Awards</a> &nbsp;·&nbsp;
+  <a href="#teaching-assistant-experience">Teaching</a> &nbsp;·&nbsp;
+  <a href="#conferences-and-workshops">Conferences</a>
+</div>
+
 ## Welcome!
 
 I am a fifth-year PhD student in the [Department of Statistical Science](https://stat.duke.edu) at Duke University, privileged to be working with [Dr. Jason Xu](https://jasonxu90.github.io) and [Dr. Alexander A. Fisher](https://athos00.github.io). Currently, my research lies at the intersection of **epidemiology and phylodynamic inference**. Stochastic epidemic models evolve in continuous time, while available data are typically reported in aggregated daily or weekly counts. Part of my work involves developing computationally efficient and flexible approaches to address this fundamental missing-data challenge. In addition, I am exploring how incorporating sequence data alongside case-count data can improve inference of key epidemic parameters and provide a more comprehensive understanding of disease dynamics.
