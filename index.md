@@ -1,14 +1,6 @@
 ---
 layout: homepage
 ---
-<div class="section-nav">
-  <a href="#welcome">About</a> &nbsp;·&nbsp;
-  <a href="#publications">Publications</a> &nbsp;·&nbsp;
-  <a href="#education">Education</a> &nbsp;·&nbsp;
-  <a href="#selected-honors-and-awards">Awards</a> &nbsp;·&nbsp;
-  <a href="#teaching-assistant-experience">Teaching</a> &nbsp;·&nbsp;
-  <a href="#conferences-and-workshops">Conferences</a>
-</div>
 
 ## Welcome!
 
